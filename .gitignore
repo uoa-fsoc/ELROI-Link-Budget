@@ -1,0 +1,8 @@
+# Fichiers systeme macOS
+.DS_Store
+
+# Sauvegardes automatiques de Jupyter
+.ipynb_checkpoints/
+
+# Fichiers temporaires Word/Office
+~$*
